@@ -1,0 +1,7 @@
+{
+  "name": "activityq",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
